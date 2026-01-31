@@ -1,0 +1,12 @@
+User registered with email john.doe@gmail.com on 2025-01-20.
+Backup email: fake@@gmail..com
+
+Visit https://www.example.com or http://malicious-site<script>.com
+
+Call support at (123) 456-7890 or 123-456-7890.
+Invalid number: 12345-678
+valid number: (+250) 789-123-456
+
+
+Payment made using card 1234-5678-9012-3456.
+Fake card: 1111-2222-333

@@ -1,0 +1,14 @@
+{
+  "emails": [
+    "john.doe@gmail.com"
+  ],
+  "urls": [
+    "https://www.example.com"
+  ],
+  "phones": [
+    "(+250) 789-123-456"
+  ],
+  "cards": [
+    "**** **** **** 3456"
+  ]
+}
